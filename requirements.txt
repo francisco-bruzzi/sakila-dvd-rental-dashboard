@@ -1,0 +1,6 @@
+# Dependencias mínimas para regenerar los datos (Python 3.11 o superior)
+pandas==3.0.3
+SQLAlchemy==2.0.51
+PyMySQL==1.2.0
+python-dotenv==1.2.4
+ipykernel==7.3.0   # para ejecutar el notebook en VS Code o Jupyter

@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+archive/dashboards/
+archive/original/
+guia_modelo_powerbi.md
